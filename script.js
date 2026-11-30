@@ -31,7 +31,7 @@ const PROJECTS = [
     gradient: 'linear-gradient(135deg,#0B2A5B,#1677FF)',
     image:    'assets/HR_SURVEY.png',
     type:     'case-study',
-    pdfUrl:   'assets/HR_Employee_Survey_Responses_Documentation_Template.pdf'
+    pdfUrl:   'assets/HR Employee Survey Responses-Data Analysis Documentaion.pdf'
   },
 
    {
@@ -56,6 +56,18 @@ const PROJECTS = [
       image:     'assets/SALES_DASHBOARD.png',
       type:     'case-study',
       pdfUrl:   'assets/Sales_Performance_Dashboard_Documentation.pdf'
+       },
+   
+    {
+      title:    'iPhone Sales Performance Dashboard',
+      desc:      'An Exploratory Analysis of Product Sales, Revenue, Customer Orders, Payment Preferences, and Regional Performance.',
+      tags:      ['EXCEL','POWER QUERY'],
+      tagColors:  ['#fbbf24','#a78bfa','#f87171'],
+      emoji:     'IPHONE📱',
+      gradient:  'linear-gradient(135deg,#0B2A5B,#1677FF)',
+      image:     'assets/Iphone_Sales_Analysis.png',
+      type:     'case-study',
+      pdfUrl:   'assets/iPhone_Model_Sales_Analysis_Documentation.pdf'
        },
 ];
 
