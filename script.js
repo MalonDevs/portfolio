@@ -67,7 +67,7 @@ const PROJECTS = [
       gradient:  'linear-gradient(135deg,#0B2A5B,#1677FF)',
       image:     'assets/Iphone_Sales_Analysis.png',
       type:     'case-study',
-      pdfUrl:   'assets/iPhone_Model_Sales_Analysis_Documentation.pdf'
+      pdfUrl:   'assets/iPhone_Sales_Analysis_Documentation.pdf'
        },
 ];
 
